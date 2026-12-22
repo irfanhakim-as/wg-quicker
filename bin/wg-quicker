@@ -17,7 +17,7 @@ source "${SRC_DIR}/../share/doc/${app_namespace}/package.conf"
 
 # print help message
 function help() {
-    echo "Usage: $(basename ${0}) [OPTIONS] [profile]"; echo
+    echo "Usage: ${0##*/} [OPTIONS] [profile]"; echo
     echo "OPTIONS:"
     echo "  -c, --current       Return current active profile"
     echo "  -l, --list          Return list of available profiles"
